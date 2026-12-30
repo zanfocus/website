@@ -1,0 +1,44 @@
+:root{
+  --green:#08776b;
+  --deep:#082f3b;
+  --blue:#2b9f9b;
+  --yellow:#c8a15a;
+  --ink:#132c34;
+  --muted:#5c6e72;
+  --paper:#f4f7f7;
+  --line:#d9e3e3;
+  --shadow:0 24px 70px rgba(8,47,59,.12);
+}
+body{color:var(--ink);background:#fff;-webkit-font-smoothing:antialiased}
+h1,h2,h3{letter-spacing:-.025em}
+h2{font-size:clamp(2.15rem,4.25vw,3.9rem)}
+.container{width:min(1200px,calc(100% - 56px))}
+.site-header{height:82px;background:rgba(255,255,255,.97);backdrop-filter:blur(14px);border-bottom:1px solid rgba(8,47,59,.1)}
+.brand{gap:14px}.brand img{width:51px;height:56px}.brand strong{color:var(--deep);font-size:1.28rem;letter-spacing:.02em}.brand small{font-size:.73rem;letter-spacing:.035em}
+.site-header nav{gap:26px}.site-header nav a{font-size:.87rem;color:#29434a}.site-header nav a:hover{color:var(--green)}
+.lang-link{border-color:#c8d6d6!important;border-radius:99px!important;padding:6px 11px!important}
+.hero{min-height:720px;height:min(800px,calc(100vh - 24px));padding-top:82px;align-items:center}
+.hero-photo{background-position:center 45%;filter:saturate(.82) contrast(1.03)}
+.hero-shade{background:linear-gradient(90deg,rgba(4,35,44,.96) 0%,rgba(5,49,56,.76) 46%,rgba(5,41,48,.22) 78%),linear-gradient(0deg,rgba(5,38,44,.64),transparent 50%)}
+.hero-content{padding:55px 0 155px}.hero h1{font-size:clamp(3.15rem,6.6vw,5.9rem);max-width:850px;letter-spacing:-.045em}.hero h1 span{color:#7bd0c5}.hero-copy{max-width:680px;color:#e6f1f0}.eyebrow{color:var(--green);letter-spacing:.17em;font-size:.72rem}.eyebrow.light{color:#91d8cf}
+.button{border-radius:7px;min-height:50px;padding:0 24px}.button.primary{background:var(--yellow);color:#152f35}.button.ghost{border-color:rgba(255,255,255,.48)}.button.ghost:hover{background:rgba(255,255,255,.08)}
+.trust-strip{position:absolute;left:50%;bottom:0;transform:translateX(-50%);border-radius:10px 10px 0 0;box-shadow:0 -8px 38px rgba(4,35,44,.13);overflow:hidden}.trust-strip div{padding:24px 34px}.trust-strip strong{color:var(--deep)}
+.section{padding:82px 0}.split{gap:72px}.prose{color:#496066}.prose p:first-child{font-size:1.25rem}
+.mission-band{background:#eef3f3;padding:58px 0}.mission-grid article{border-color:#cedbdb}.mission-grid .number{color:var(--yellow)}
+.section-head{margin-bottom:40px}.section-head>p{font-size:1.02rem}
+.programme-grid{gap:20px}.programme{border:1px solid var(--line);border-top:3px solid var(--blue);border-radius:9px;min-height:0;padding:32px;background:#f7f9f9}.programme.featured{min-height:0;border:0;border-top:3px solid var(--yellow);border-radius:9px;background:linear-gradient(155deg,#0a766c,var(--deep));padding:40px 104px 40px 40px;justify-content:flex-start}.programme .icon{color:var(--green)}.programme.featured .icon{color:#d7b873}.programme li{border-color:rgba(255,255,255,.35)}
+.youth-focus{padding:72px 0;background:#edf7f6}.youth-panel{border:1px solid var(--line);border-top:4px solid var(--blue);border-radius:9px;box-shadow:0 18px 48px rgba(8,47,59,.1)}.engagements>div{border-left:3px solid var(--yellow);border-radius:5px}
+.zsbfp-spotlight{padding:74px 0;background:linear-gradient(135deg,var(--deep),#0a756c)}.spotlight-meta span{border-radius:6px}
+.field{background:#f0f5f5}.photo-card img{border-radius:8px}.photo-card:before{background:var(--yellow);border-radius:8px}.photo-card p{border-radius:6px}.steps span{background:var(--deep)}
+.featured-leaders article{border-radius:8px;background:linear-gradient(145deg,var(--deep),#10434d)}.initials{background:var(--yellow)}.board-grid{border-radius:8px;overflow:hidden}
+.updates{background:#f4f7f7}.updates-grid{gap:20px}.updates-grid article{border:1px solid var(--line);border-radius:8px;overflow:hidden;box-shadow:0 12px 34px rgba(8,47,59,.06)}
+.partnership{background:var(--deep)}.button.white{border-radius:7px}.partner-line{color:#b7cbc9}.partner-line strong{color:#fff}
+.resource-list a{transition:background .2s ease,padding .2s ease}.resource-list a:hover{padding-left:20px}.doc-icon{border-radius:5px}
+.contact{padding:82px 0;background:linear-gradient(140deg,#0a766c,var(--deep))}.contact-card{border-radius:9px;box-shadow:var(--shadow)}
+.social-link{border-radius:7px}.whatsapp-float{box-shadow:0 12px 32px rgba(8,47,59,.24)}
+footer{background:#061f28}
+.nav-dropdown{position:relative}.nav-dropdown:not([open])>div{display:none}.nav-dropdown summary{display:flex;align-items:center;gap:6px;cursor:pointer;font-weight:600;font-size:.87rem;color:#29434a;list-style:none}.nav-dropdown summary::-webkit-details-marker{display:none}.nav-dropdown summary span{font-size:.8rem;color:var(--green);transition:transform .18s ease}.nav-dropdown[open] summary span{transform:rotate(180deg)}.nav-dropdown>div{position:absolute;top:calc(100% + 17px);left:-18px;width:275px;padding:10px;background:#fff;border:1px solid var(--line);border-radius:8px;box-shadow:0 18px 44px rgba(8,47,59,.16);display:grid}.nav-dropdown>div a{padding:10px 12px;border-radius:5px;font-size:.84rem}.nav-dropdown>div a:hover{background:var(--paper)}
+.page-hero{padding:105px 0 76px;background:linear-gradient(135deg,var(--deep),#0b766c)}.page-hero h1{font-size:clamp(2.7rem,5.2vw,4.75rem)}
+.page-section{padding:72px 0}.status-card,.focus-grid article,.team-list article,.accountability-grid article{border-radius:7px}.status-card{border-color:var(--line);box-shadow:0 10px 30px rgba(8,47,59,.05)}.status-card.featured{background:var(--deep)}.governance-flow div{background:var(--deep);border-radius:6px}
+@media(max-width:850px){.container{width:min(100% - 36px,1200px)}.site-header{height:76px}.hero{height:auto;min-height:720px;padding-top:76px;align-items:flex-end}.hero-content{padding:72px 0 205px}.trust-strip{width:calc(100% - 36px)}.section{padding:62px 0}.nav-dropdown{width:100%}.nav-dropdown summary{justify-content:space-between;font-size:.92rem}.nav-dropdown>div{position:static;width:100%;margin-top:10px;padding:8px 0 4px 12px;border:0;border-left:2px solid var(--line);border-radius:0;box-shadow:none}.nav-dropdown>div a{padding:8px 12px}}
+@media(max-width:520px){.container{width:min(100% - 28px,1200px)}.hero{min-height:680px}.hero-content{padding:58px 0 205px}.hero h1{font-size:3rem}.trust-strip{width:calc(100% - 28px)}.trust-strip div{padding:11px 18px}.section{padding:54px 0}.programme,.programme.featured{border-radius:7px}.page-hero{padding:58px 0 46px}.page-section{padding:56px 0}.mission-band,.youth-focus,.zsbfp-spotlight,.contact{padding:56px 0}}

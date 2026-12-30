@@ -1,0 +1,84 @@
+/* Browser reset the page was built on. It sits in a layer, so every rule below wins over it. */
+@layer base {
+  *, ::before, ::after, ::backdrop { box-sizing:border-box; margin:0; padding:0; border:0 solid; }
+  html { line-height:1.5; -webkit-text-size-adjust:100%; tab-size:4; font-family:Arial, Helvetica, sans-serif; -webkit-tap-highlight-color:transparent; }
+  h1, h2, h3, h4, h5, h6 { font-size:inherit; font-weight:inherit; }
+  a { color:inherit; text-decoration:inherit; }
+  b, strong { font-weight:bolder; }
+  small { font-size:80%; }
+  ol, ul { list-style:none; }
+  img { display:block; vertical-align:middle; max-width:100%; height:auto; }
+}
+.antialiased { -webkit-font-smoothing:antialiased; -moz-osx-font-smoothing:grayscale; }
+:root { --background:#ffffff; --foreground:#171717; }
+body { margin: 0; background: #f4f7f6; color: #17342f; font-family: Arial, Helvetica, sans-serif; }
+.updates-page h1 { font-size:clamp(2rem,4vw,3.4rem); letter-spacing:-.04em; margin:.2rem 0 .7rem; color:#123d37; }
+.eyebrow { font-size:.72rem!important; font-weight:800; letter-spacing:.16em; color:#0c7668!important; }
+.updates-page { max-width:1060px; margin:auto; padding:28px 24px 80px; }
+.updates-page nav { display:flex; justify-content:space-between; border-bottom:1px solid #d5e1df; padding-bottom:18px; font-size:.88rem; }
+.updates-page nav a { color:#0c7668; font-weight:700; text-decoration:none; }
+.updates-page>header { padding:70px 0 45px; max-width:700px; }
+.updates-page>header p { color:#607a75; font-size:1.08rem; }
+.updates-page section { display:grid; gap:24px; }
+.updates-page article { overflow:hidden; display:grid; grid-template-columns:minmax(220px,.7fr) 1.3fr; background:#fff; border:1px solid #dce7e4; border-radius:17px; }
+.updates-page article>img { width:100%; height:100%; min-height:280px; object-fit:cover; }
+.updates-page article>div { padding:30px; }
+.type-label { text-transform:uppercase; letter-spacing:.12em; font-size:.7rem; color:#0c7668; font-weight:800; }
+.updates-page h2 { font-size:1.6rem; margin:.6rem 0; }
+.summary { font-weight:700; color:#4a6964; }
+.article-body { white-space:pre-wrap; line-height:1.65; color:#405d58; }
+.updates-page time { display:block; margin-top:20px; font-size:.8rem; color:#718681; }
+@media(max-width:850px) {
+  .updates-page article { grid-template-columns:1fr }
+}
+@media(max-width:560px) {
+  .updates-page article>img { min-height:220px }
+}
+@media (prefers-color-scheme: dark) {
+  :root { --background:#0a0a0a; --foreground:#ededed; }
+}
+body { background: var(--background); color: var(--foreground); font-family: Arial, Helvetica, sans-serif; }
+.vacancy-section { display:block!important; }
+.vacancy-card { display:block!important; overflow:hidden; background:#fff; border:1px solid #d5e3df; border-radius:22px; box-shadow:0 18px 55px #17342f12; color:#17342f; }
+.vacancy-heading { display:flex; justify-content:space-between; align-items:flex-start; gap:32px; padding:38px 40px 32px; background:linear-gradient(135deg,#f4faf8 0%,#fff 70%); border-bottom:1px solid #e0eae7; }
+.vacancy-heading h2 { margin:.7rem 0 .6rem; font-size:clamp(1.9rem,4vw,3rem); line-height:1.08; color:#123d37; letter-spacing:-.035em; }
+.vacancy-heading .summary { max-width:650px; margin:0; }
+.deadline-card { flex:0 0 200px; padding:18px; border-radius:14px; background:#123d37; color:#fff; }
+.deadline-card small { display:block; font-size:.67rem; letter-spacing:.12em; color:#9ed8cd; font-weight:800; margin-bottom:7px; }
+.deadline-card strong { display:block; font-size:1.05rem; }
+.vacancy-intro { padding:32px 40px 12px; font-size:1.02rem; line-height:1.72; color:#405d58; }
+.vacancy-intro p:first-child { margin-top:0; }
+.vacancy-grid { display:grid; grid-template-columns:1fr 1fr; gap:22px; padding:18px 40px 30px; }
+.vacancy-grid section { padding:27px; border-radius:16px; background:#f6f9f8; border:1px solid #e0e9e7; }
+.vacancy-card h3 { color:#123d37; font-size:1.15rem; margin:0 0 14px; }
+.vacancy-card ul { margin:0; padding-left:1.2rem; color:#405d58; line-height:1.62; }
+.vacancy-card li+li { margin-top:11px; }
+.vacancy-card li::marker { color:#0c7668; }
+.placement-conditions { margin:0 40px 30px; padding:24px 26px; border-left:4px solid #e9ad28; background:#fffaf0; }
+.placement-conditions p { margin:0; line-height:1.65; color:#536761; }
+.apply-panel { display:flex; justify-content:space-between; align-items:center; gap:28px; margin:0 40px; padding:30px; border-radius:17px; background:#103e38; color:#fff; }
+.apply-panel h3 { color:#fff; margin:.35rem 0 .5rem; font-size:1.45rem; }
+.apply-panel p { margin:0; color:#d5e7e3; line-height:1.55; }
+.apply-panel .eyebrow { color:#8ee0cf!important; }
+.apply-button { flex:0 0 auto; display:inline-flex; align-items:center; justify-content:center; min-height:48px; padding:0 22px; border-radius:10px; background:#f2b544; color:#17342f; text-decoration:none; font-weight:800; }
+.apply-button:hover { background:#f6c55b; }
+.equal-opportunity { margin:28px 40px 38px; padding-top:24px; border-top:1px solid #e1eae8; color:#4e6863; line-height:1.6; }
+.section-heading { padding:54px 0 4px; }
+.section-heading h2 { font-size:clamp(1.7rem,3vw,2.4rem); color:#123d37; margin:.35rem 0 1.3rem; }
+.news-section { margin-top:24px; }
+@media(max-width:850px) {
+  .vacancy-grid { grid-template-columns:1fr }
+  .vacancy-heading { display:grid }
+  .deadline-card { width:auto;max-width:260px }
+  .apply-panel { align-items:flex-start;flex-direction:column }
+}
+@media(max-width:560px) {
+  .updates-page { padding:20px 15px 60px }
+  .updates-page>header { padding:48px 3px 32px }
+  .vacancy-heading,.vacancy-intro { padding-left:22px;padding-right:22px }
+  .vacancy-grid { padding:14px 22px 24px }
+  .vacancy-grid section { padding:21px }
+  .placement-conditions,.apply-panel,.equal-opportunity { margin-left:22px;margin-right:22px }
+  .apply-panel { padding:24px 22px }
+  .apply-button { width:100%;box-sizing:border-box }
+}
