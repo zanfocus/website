@@ -18,3 +18,5 @@ addEventListener('hashchange',go);go();
 const tip=()=>document.body.classList.toggle('at-top',scrollY<360);addEventListener('scroll',tip,{passive:true});tip();
 // The communications vacancy closes by itself at midnight (Zanzibar time) after 10 January 2027
 if($('#apply')&&Date.now()>=Date.parse('2027-01-11T00:00:00+03:00')){$('#status').textContent='Applications closed';$('#apply').innerHTML='<div><h3>Thank you for applying</h3><p>ZFO will contact shortlisted candidates directly.</p></div>'}
+// The assistant accountant vacancy closes by itself at midnight (Zanzibar time) after 17 January 2027
+if($('#apply-accountant')&&Date.now()>=Date.parse('2027-01-18T00:00:00+03:00')){$('#status-accountant').textContent='Applications closed';$('#apply-accountant').innerHTML='<div><h3>Thank you for applying</h3><p>ZFO will contact shortlisted candidates directly.</p></div>'}
